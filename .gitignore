@@ -1,0 +1,14 @@
+# ChromaDB の永続化ディレクトリ（PDF から再生成できるためコミットしない）
+chroma_db/
+
+# 環境変数（APIキーを含むためコミットしない）
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
